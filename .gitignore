@@ -1,0 +1,10 @@
+editing/node_modules/
+editing/build/
+tools/npm-cache/
+tools/whisper-cpp/
+work/
+raw-footage/
+references/
+assets/
+outputs/
+.agents/
